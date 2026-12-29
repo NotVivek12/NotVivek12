@@ -1,87 +1,45 @@
-<h1 align="center">Hi 👋, I'm Vivek Upadhayay</h1>
-<h3 align="center">Welcome to my GitHub Profile 🚀</h3>
+<div align="center">
+  <img src="./github-banner.png" width="100%" alt="Rainy midnight developer desk" />
+  <br /><br />
+  <img src="./assets/header.png" width="100%" alt="notvivek. — developer by choice, debugger by circumstances." />
+  <p>Hey, I'm Vivek. I turn random ideas into software and spend unreasonable amounts of time figuring out why things don't work.</p>
+  <img src="./assets/focus.png" width="100%" alt="Open Source · Backend Engineering · Applied AI" />
+</div>
+
+### currently in my inventory
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=NotVivek12&label=Profile%20views&color=0e75b6&style=flat" alt="notvivek12" />
+  <img src="./assets/inventory.png" width="100%" alt="Ad Astra, Node.js, Samsung PRISM and Hackathons" />
 </p>
+
+### things that escaped localhost
 
 <p align="center">
-  <a href="https://twitter.com/notvivek12" target="blank">
-    <img src="https://img.shields.io/twitter/follow/notvivek12?logo=twitter&style=for-the-badge" alt="Twitter Follow" />
-  </a>
+  <a href="https://github.com/NotVivek12/FightBack"><img src="./assets/fightback.png" width="100%" alt="FightBack — Multi-agent AI consumer advocate" /></a>
+  <br />
+  <img src="./assets/rift.png" width="100%" alt="Rift — Autonomous CI/CD healing agent" />
+  <br />
+  <a href="https://github.com/NotVivek12/unify-x"><img src="./assets/unify-x.png" width="100%" alt="UNIFY-X — Edge AI hackathon winner" /></a>
 </p>
+
+### weapons of choice
+
+<p align="center">
+  <img src="./assets/skills.png" width="100%" alt="Java, Python, C++, JavaScript, TypeScript, React, Next.js, Node.js, FastAPI, PostgreSQL, MongoDB, Docker, Git and Linux" />
+</p>
+
+### outside my repositories
+
+Contributed to [Node.js Core #61453](https://github.com/nodejs/node/pull/61453).
+
+Fixed a Windows DNS SRV regression, shipped in v24.14.0 and v25.6.1.
 
 ---
 
-- 🌱 I’m currently learning **Full Stack Web Development**
-- 👨‍💻 All of my projects are available on my [GitHub Profile](https://github.com/NotVivek12)
-- 💬 Ask me about **C, C++, Java**
-- 📫 Reach me on **[LinkedIn](https://www.linkedin.com/in/vivek-upadhayay/)**
-- ⚡ Fun fact: **I'm a Student & a Tech Enthusiast**
+<div align="center">
 
----
+[Portfolio](https://portfolio-vivek-me.vercel.app) · [LinkedIn](https://linkedin.com/in/vivek-upadhayay) · [LeetCode](https://leetcode.com/u/NotVivek12/)
 
-### 🤝 Connect with me:
-<p align="left">
-  <a href="https://twitter.com/notvivek12" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Twitter" height="30" width="40" />
-  </a>
-  <a href="https://linkedin.com/in/vivek-upadhayay" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
-  </a>
-  <a href="https://stackoverflow.com/users/23301890" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="Stack Overflow" height="30" width="40" />
-  </a>
-  <a href="https://instagram.com/notvivek12" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" />
-  </a>
-</p>
+`// TODO: get some sleep.`
 
----
-
-### 🛠️ Languages and Tools:
-<p align="left">
-  <a href="https://developer.android.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" width="40" height="40"/></a>
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="40" height="40"/></a>
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="40" height="40"/></a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="40" height="40"/></a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40" height="40"/></a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" height="40"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40"/></a>
-  <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" width="40" height="40"/></a>
-  <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" width="40" height="40"/></a>
-</p>
-
----
-
-### 💡 LeetCode Stats:
-<p align="left">
-  <img src="https://leetcard.jacoblin.cool/NotVivek12?theme=dark&font=Baloo%20Chettan%202&ext=heatmap" alt="LeetCode Stats" />
-</p>
-
----
-
-### 📊 GitHub Stats:
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=NotVivek12&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-</p>
-
-<p align="left">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=NotVivek12&theme=tokyonight&hide_border=false" alt="GitHub Streak" />
-</p>
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NotVivek12&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
-
----
-
-## 🏆 Summary Cards
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NotVivek12&theme=tokyonight)
-
----
-
-### 🚀 Fun Extras
-<p align="left">
-  <img src="https://github-profile-trophy.vercel.app/?username=NotVivek12&theme=tokyonight&no-frame=false&no-bg=false&margin-w=4" alt="GitHub Trophies"/>
-</p>
+</div>
