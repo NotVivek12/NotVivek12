@@ -1,50 +1,87 @@
-<div align="center">
+<h1 align="center">Hi 👋, I'm Vivek Upadhayay</h1>
+<h3 align="center">Welcome to my GitHub Profile 🚀</h3>
 
-<h1>✦ hey, i'm vivek!</h1>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=NotVivek12&label=Profile%20views&color=0e75b6&style=flat" alt="notvivek12" />
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1200&color=7C9BD1&center=true&vCenter=true&width=500&lines=building+things+that+solve+problems;breaking+things+to+understand+them;one+commit+at+a+time+%E2%9C%A6" alt="Building, breaking and learning" />
-
-<p>Software developer from Bengaluru, India.<br>
-I like building useful software, exploring AI, and figuring out how things work under the hood.</p>
-
-<code>Backend</code> · <code>Full Stack</code> · <code>Open Source</code> · <code>AI</code>
-
-<br><br>
-
-Co-founder &amp; CTO at <a href="https://www.adastracommunity.in/">Ad Astra</a> · Samsung PRISM Excellence Award recipient
-
-</div>
-
-### ✧ a few things i've built
-
-| Project | What it does |
-| :--- | :--- |
-| [FightBack](https://github.com/NotVivek12/FightBack) | Multi-agent AI platform that helps consumers navigate complaints. |
-| [Krishi](https://github.com/NotVivek12/Krishi) | Crop recommendation system using federated learning. |
-| [UNIFY-X](https://github.com/NotVivek12/unify-x) | Edge AI and sensor fusion project — winner of Innovashow's ₹1 lakh hackathon prize. |
-
-### ✧ a little open source
-
-Contributed to [Node.js core](https://github.com/nodejs/node/pull/61453), fixing a Windows DNS SRV regression with tests. Shipped in Node.js v24.14.0 and v25.6.1.
-
-### ✧ my toolbox
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,python,cpp,js,ts,react,nextjs&theme=dark" width="320" alt="Java, Python, C++, JavaScript, TypeScript, React, Next.js" />
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mongodb,docker,git&theme=dark" width="320" alt="Node.js, Express, FastAPI, PostgreSQL, MongoDB, Docker, Git" />
-
-</div>
+<p align="center">
+  <a href="https://twitter.com/notvivek12" target="blank">
+    <img src="https://img.shields.io/twitter/follow/notvivek12?logo=twitter&style=for-the-badge" alt="Twitter Follow" />
+  </a>
+</p>
 
 ---
 
-<div align="center">
+- 🌱 I’m currently learning **Full Stack Web Development**
+- 👨‍💻 All of my projects are available on my [GitHub Profile](https://github.com/NotVivek12)
+- 💬 Ask me about **C, C++, Java**
+- 📫 Reach me on **[LinkedIn](https://www.linkedin.com/in/vivek-upadhayay/)**
+- ⚡ Fun fact: **I'm a Student & a Tech Enthusiast**
 
-<a href="https://portfolio-vivek-me.vercel.app">portfolio</a> &nbsp;·&nbsp;
-<a href="https://www.linkedin.com/in/vivek-upadhayay/">linkedin</a> &nbsp;·&nbsp;
-<a href="https://leetcode.com/u/NotVivek12/">leetcode</a>
+---
 
-<p><sub>always building, always learning ♡</sub></p>
+### 🤝 Connect with me:
+<p align="left">
+  <a href="https://twitter.com/notvivek12" target="blank">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Twitter" height="30" width="40" />
+  </a>
+  <a href="https://linkedin.com/in/vivek-upadhayay" target="blank">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
+  </a>
+  <a href="https://stackoverflow.com/users/23301890" target="blank">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="Stack Overflow" height="30" width="40" />
+  </a>
+  <a href="https://instagram.com/notvivek12" target="blank">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" />
+  </a>
+</p>
 
-</div>
+---
+
+### 🛠️ Languages and Tools:
+<p align="left">
+  <a href="https://developer.android.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" width="40" height="40"/></a>
+  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="40" height="40"/></a>
+  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="40" height="40"/></a>
+  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="40" height="40"/></a>
+  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40" height="40"/></a>
+  <a href="https://www.java.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" height="40"/></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40"/></a>
+  <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" width="40" height="40"/></a>
+  <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" width="40" height="40"/></a>
+</p>
+
+---
+
+### 💡 LeetCode Stats:
+<p align="left">
+  <img src="https://leetcard.jacoblin.cool/NotVivek12?theme=dark&font=Baloo%20Chettan%202&ext=heatmap" alt="LeetCode Stats" />
+</p>
+
+---
+
+### 📊 GitHub Stats:
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=NotVivek12&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+</p>
+
+<p align="left">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=NotVivek12&theme=tokyonight&hide_border=false" alt="GitHub Streak" />
+</p>
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NotVivek12&layout=compact&theme=tokyonight" alt="Top Languages" />
+</p>
+
+---
+
+## 🏆 Summary Cards
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NotVivek12&theme=tokyonight)
+
+---
+
+### 🚀 Fun Extras
+<p align="left">
+  <img src="https://github-profile-trophy.vercel.app/?username=NotVivek12&theme=tokyonight&no-frame=false&no-bg=false&margin-w=4" alt="GitHub Trophies"/>
+</p>
